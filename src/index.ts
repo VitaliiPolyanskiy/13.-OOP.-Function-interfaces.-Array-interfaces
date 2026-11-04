@@ -18,7 +18,7 @@ interface IStringArray {
 }
 
 function show(languages: IStringArray): void {
-    for (var index in languages) {
+    for (let index in languages) {
         console.log(languages[index]);
     }
 }
@@ -26,14 +26,14 @@ function show(languages: IStringArray): void {
 let languages = ["C++", "C#", "Java"];
 show(languages);
 let numbers = [1, 2, 3];
-//show(numbers); // Ошибка компиляции: несоответствие типов
+//show(numbers); // Помилка компіляції: невідповідність типів
 
 interface IDictionary {
     [index: string]: string;
 }
 
 function draw(colors: IDictionary): void {
-    for (var index in colors) {
+    for (let index in colors) {
         console.log(index + ":" +colors[index]);
     }
 }
